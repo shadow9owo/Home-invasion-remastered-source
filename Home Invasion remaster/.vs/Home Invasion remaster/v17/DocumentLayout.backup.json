@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2F8539-577C-A691-F216-270F94F0698E}|AstarPathfindingProjectEditor.csproj|c:\\users\\shadowdev\\cloud repositories\\home invasion remaster\\assets\\astarpathfindingproject\\editor\\astarupdatechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2F8539-577C-A691-F216-270F94F0698E}|AstarPathfindingProjectEditor.csproj|solutionrelative:assets\\astarpathfindingproject\\editor\\astarupdatechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|c:\\users\\shadowdev\\cloud repositories\\home invasion remaster\\assets\\spriteoutline\\shaders\\spriteoutline.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\spriteoutline\\shaders\\spriteoutline.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\misc\\mute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\misc\\mute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\ui\\statsupdater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\statsupdater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\pickups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pickups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\ui\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\ui\\ingameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\ingameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\cuberotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cuberotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\darkroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\darkroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\smoothmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\smoothmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\tutorialscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tutorialscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\assets\\scripts\\ui\\uicontrollerbrowse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6A4348-E2B9-DA68-3F79-357A15B951AA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\uicontrollerbrowse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AstarUpdateChecker.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\AstarPathfindingProject\\Editor\\AstarUpdateChecker.cs",
+              "RelativeDocumentMoniker": "Assets\\AstarPathfindingProject\\Editor\\AstarUpdateChecker.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\AstarPathfindingProject\\Editor\\AstarUpdateChecker.cs",
+              "RelativeToolTip": "Assets\\AstarPathfindingProject\\Editor\\AstarUpdateChecker.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAtwOcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:04:08.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpriteOutline.shader",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\SpriteOutline\\Shaders\\SpriteOutline.shader",
+              "RelativeDocumentMoniker": "Assets\\SpriteOutline\\Shaders\\SpriteOutline.shader",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\SpriteOutline\\Shaders\\SpriteOutline.shader",
+              "RelativeToolTip": "Assets\\SpriteOutline\\Shaders\\SpriteOutline.shader",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwEQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-09-17T12:46:36.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "statsupdater.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\statsupdater.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ui\\statsupdater.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\statsupdater.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ui\\statsupdater.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAlwCoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:09:30.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "settingsmanager.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\settingsmanager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ui\\settingsmanager.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\settingsmanager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ui\\settingsmanager.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAtwKQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:09:22.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ingameui.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\ingameui.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ui\\ingameui.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\ingameui.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ui\\ingameui.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAlwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:09:01.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "cuberotator.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\cuberotator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\cuberotator.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\cuberotator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\cuberotator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:06:30.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "darkroom.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\darkroom.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\darkroom.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\darkroom.cs",
+              "RelativeToolTip": "Assets\\Scripts\\darkroom.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:06:25.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "smoothmove.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\smoothmove.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\smoothmove.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\smoothmove.cs",
+              "RelativeToolTip": "Assets\\Scripts\\smoothmove.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:06:20.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "mute.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\misc\\mute.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\misc\\mute.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\misc\\mute.cs",
+              "RelativeToolTip": "Assets\\Scripts\\misc\\mute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T20:14:49.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "movement.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\movement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\movement.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\movement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\movement.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAtwCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T20:04:23.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "tutorialscript.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\tutorialscript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\tutorialscript.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\tutorialscript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\tutorialscript.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAowGEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:54:40.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "uicontrollerbrowse.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\uicontrollerbrowse.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ui\\uicontrollerbrowse.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\ui\\uicontrollerbrowse.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ui\\uicontrollerbrowse.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowEYAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:49:17.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "pickups.cs",
+              "DocumentMoniker": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\pickups.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\pickups.cs",
+              "ToolTip": "C:\\Users\\shadowdev\\Cloud Repositories\\Home Invasion remaster\\Assets\\Scripts\\pickups.cs",
+              "RelativeToolTip": "Assets\\Scripts\\pickups.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:46:09.408Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
